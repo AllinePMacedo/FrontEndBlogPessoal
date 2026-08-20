@@ -1,4 +1,4 @@
-import {Token} from "@angular/compiler";
+import { Token } from "@angular/compiler";
 
 export const environment = {
   production: true,
